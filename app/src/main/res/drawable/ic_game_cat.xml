@@ -1,0 +1,123 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Water Chamber Glass Contour -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.5"
+        android:fillColor="#1500E5FF"
+        android:pathData="M24,20 C24,14 30,10 38,10 L82,10 C90,10 96,14 96,20 L96,96 C96,106 88,114 78,114 L42,114 C32,114 24,106 24,96 Z" />
+
+    <!-- Glass Specular Highlight Curve -->
+    <path
+        android:strokeColor="#80FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M30,22 L30,96 C30,102 34,108 40,110" />
+
+    <!-- Cat Body Base -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M36,68 C36,46 44,40 60,40 C76,40 84,46 84,68 C84,86 78,100 60,100 C42,100 36,86 36,68 Z" />
+
+    <!-- Cat Chest Fluff -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:pathData="M50,66 C50,56 55,52 60,52 C65,52 70,56 70,66 C70,78 66,88 60,88 C54,88 50,78 50,66 Z" />
+
+    <!-- Cat Left Ear (Outer + Inner) -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M42,44 L32,18 L54,34 Z" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M40,38 L35,24 L48,32 Z" />
+
+    <!-- Cat Right Ear (Outer + Inner) -->
+    <path
+        android:fillColor="#F57C00"
+        android:pathData="M78,44 L88,18 L66,34 Z" />
+    <path
+        android:fillColor="#FF8A80"
+        android:pathData="M80,38 L85,24 L72,32 Z" />
+
+    <!-- Cat Head Rounding -->
+    <path
+        android:fillColor="#FFA726"
+        android:pathData="M38,46 C38,32 48,28 60,28 C72,28 82,32 82,46 C82,60 72,66 60,66 C48,66 38,60 38,46 Z" />
+
+    <!-- Forehead Stripes -->
+    <path
+        android:strokeColor="#E65100"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M60,30 L60,38 M54,32 L55,37 M66,32 L65,37" />
+
+    <!-- Left Eye (Eye Socket, Emerald Iris, Pupil, Highlight) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,46 C45,40 50,38 54,42 C54,48 49,50 45,46 Z" />
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M47,45 C47,41 51,40 53,43 C53,47 49,48 47,45 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M49,43 L51,43 L50,47 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,42 A1,1 0 1,0 48,40 A1,1 0 1,0 48,42 Z" />
+
+    <!-- Right Eye -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,46 C75,40 70,38 66,42 C66,48 71,50 75,46 Z" />
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M73,45 C73,41 69,40 67,43 C67,47 71,48 73,45 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M71,43 L69,43 L70,47 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,42 A1,1 0 1,0 72,40 A1,1 0 1,0 72,42 Z" />
+
+    <!-- Cute Pink Nose & Mouth -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M58,50 L62,50 L60,53 Z" />
+    <path
+        android:strokeColor="#37474F"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M60,53 L60,56 C57,56 55,59 57,61 M60,56 C63,56 65,59 63,61" />
+
+    <!-- Precision Whiskers -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,50 L46,52 M32,56 L45,55 M74,52 L86,50 M75,55 L88,56" />
+
+    <!-- Cat Paws -->
+    <path
+        android:fillColor="#FFE0B2"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="1.5"
+        android:pathData="M44,92 C44,86 52,86 52,92 C52,98 44,98 44,92 Z" />
+    <path
+        android:fillColor="#FFE0B2"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="1.5"
+        android:pathData="M68,92 C68,86 76,86 76,92 C76,98 68,98 68,92 Z" />
+
+    <!-- Bubbles in Fluid -->
+    <path
+        android:fillColor="#4000E5FF"
+        android:strokeColor="#80FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M38,76 A3,3 0 1,0 38,70 A3,3 0 1,0 38,76 Z M82,82 A4,4 0 1,0 82,74 A4,4 0 1,0 82,82 Z M78,32 A2,2 0 1,0 78,28 A2,2 0 1,0 78,32 Z" />
+</vector>

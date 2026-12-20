@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outermost Magnetic Guide Ring -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M60,10 A50,50 0 0,1 110,60 M110,60 A50,50 0 0,1 60,110 M60,110 A50,50 0 0,1 10,60 M10,60 A50,50 0 0,1 60,10" />
+
+    <!-- Cardinal Laser Alignment Ticks -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="square"
+        android:pathData="M60,2 L60,14 M60,106 L60,118 M2,60 L14,60 M106,60 L118,60" />
+
+    <!-- Secondary Segmented Ring (Electric Violet) -->
+    <path
+        android:strokeColor="#A855F7"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M60,24 A36,36 0 0,1 96,60 M60,96 A36,36 0 0,1 24,60" />
+
+    <!-- Tertiary Segmented Ring (Neon Green) -->
+    <path
+        android:strokeColor="#00E676"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M60,34 A26,26 0 0,1 86,60 M60,86 A26,26 0 0,1 34,60" />
+
+    <!-- Reactor Chamber Center Glow -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M60,42 A18,18 0 1,0 60,78 A18,18 0 1,0 60,42 Z" />
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,49 A11,11 0 1,0 60,71 A11,11 0 1,0 60,49 Z" />
+
+    <!-- Energy Spark Points -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M60,56 L62,60 L60,64 L58,60 Z M56,60 L60,58 L64,60 L60,62 Z" />
+</vector>

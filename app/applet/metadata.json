@@ -1,0 +1,6 @@
+{
+  "name": "گوشی+",
+  "description": "گوشی+: جعبه‌ابزار سوپرقابلیت‌ها و ترفندهای جادویی گوشی (خاک‌گیر اسپیکر، ژست‌های ترسیمی، فیزیک آب و سنگ، آیکون‌های توپی و ۵۰ قابلیت خفن)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

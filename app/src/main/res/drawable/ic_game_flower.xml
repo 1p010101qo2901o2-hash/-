@@ -1,0 +1,95 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Clay Pot Base & Shadow -->
+    <path
+        android:fillColor="#BF360C"
+        android:pathData="M38,76 L82,76 L76,108 L44,108 Z" />
+    <path
+        android:fillColor="#E64A19"
+        android:pathData="M38,76 L74,76 L68,108 L44,108 Z" />
+
+    <!-- Pot Top Rim with Highlight -->
+    <path
+        android:fillColor="#FF7043"
+        android:pathData="M32,68 L88,68 L85,78 L35,78 Z" />
+    <path
+        android:strokeColor="#FFAB91"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M34,70 L86,70" />
+
+    <!-- Stem with Curvature -->
+    <path
+        android:strokeColor="#2E7D32"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M60,70 C58,54 62,42 60,30" />
+
+    <!-- Left Leaf -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M60,56 C46,50 36,58 42,66 C52,68 58,62 60,56 Z" />
+    <path
+        android:strokeColor="#A5D6A7"
+        android:strokeWidth="1"
+        android:pathData="M60,56 C52,58 44,60 42,66" />
+
+    <!-- Right Leaf -->
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M60,46 C74,40 84,48 78,56 C68,58 62,52 60,46 Z" />
+    <path
+        android:strokeColor="#A5D6A7"
+        android:strokeWidth="1"
+        android:pathData="M60,46 C68,48 76,50 78,56" />
+
+    <!-- Flower Petals (8 Radial Neon Magenta/Rose Petals) -->
+    <!-- Top -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M60,10 C54,10 50,18 60,26 C70,18 66,10 60,10 Z" />
+    <!-- Bottom -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M60,42 C54,42 50,34 60,26 C70,34 66,42 60,42 Z" />
+    <!-- Left -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M44,26 C44,20 52,16 60,26 C52,36 44,32 44,26 Z" />
+    <!-- Right -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M76,26 C76,20 68,16 60,26 C68,36 76,32 76,26 Z" />
+    <!-- Diagonals -->
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M48,14 C44,18 50,24 60,26 C58,16 52,10 48,14 Z" />
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M72,14 C76,18 70,24 60,26 C62,16 68,10 72,14 Z" />
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M48,38 C44,34 50,28 60,26 C58,36 52,42 48,38 Z" />
+    <path
+        android:fillColor="#FF4081"
+        android:pathData="M72,38 C76,34 70,28 60,26 C62,36 68,42 72,38 Z" />
+
+    <!-- Glowing Golden Core / Pollen Center -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M60,33 A7,7 0 1,0 60,19 A7,7 0 1,0 60,33 Z" />
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M59,25 A2.5,2.5 0 1,0 59,20 A2.5,2.5 0 1,0 59,25 Z" />
+
+    <!-- Dew Drop on Petal -->
+    <path
+        android:fillColor="#B3E5FC"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.8"
+        android:pathData="M62,14 A1.5,1.5 0 1,0 62,11 A1.5,1.5 0 1,0 62,14 Z" />
+</vector>

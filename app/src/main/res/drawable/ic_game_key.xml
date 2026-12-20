@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Key Bow / Handle -->
+    <path
+        android:fillColor="#FFD54F"
+        android:strokeColor="#FFA000"
+        android:strokeWidth="3"
+        android:pathData="M28,48 C28,34 38,24 50,24 C62,24 72,34 72,48 C72,62 62,72 50,72 C38,72 28,62 28,48 Z" />
+    <path
+        android:fillColor="#0D0B14"
+        android:pathData="M40,48 C40,42 44,36 50,36 C56,36 60,42 60,48 C60,54 56,60 50,60 C44,60 40,54 40,48 Z" />
+    <!-- Key Shaft -->
+    <path
+        android:fillColor="#FFA000"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="1"
+        android:pathData="M28,44 L6,44 L6,52 L28,52 Z" />
+    <!-- Key Teeth -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M10,52 L10,64 L16,64 L16,52 Z M20,52 L20,60 L24,60 L24,52 Z" />
+</vector>

@@ -1,0 +1,66 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Back Legs (Shadow) -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M38,70 L38,98 L48,98 L48,76 Z M82,70 L82,98 L92,98 L92,76 Z" />
+
+    <!-- Elephant Main Body -->
+    <path
+        android:fillColor="#607D8B"
+        android:pathData="M32,54 C32,36 46,28 72,28 C94,28 106,40 106,62 L106,94 L94,94 L94,76 L80,76 L80,94 L66,94 L66,76 L52,76 L52,94 L36,94 L36,66 C32,66 32,58 32,54 Z" />
+
+    <!-- Toenails Front & Back -->
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M37,92 A2,2 0 1,0 37,88 A2,2 0 1,0 37,92 Z M42,92 A2,2 0 1,0 42,88 A2,2 0 1,0 42,92 Z M47,92 A2,2 0 1,0 47,88 A2,2 0 1,0 47,92 Z" />
+    <path
+        android:fillColor="#CFD8DC"
+        android:pathData="M67,92 A2,2 0 1,0 67,88 A2,2 0 1,0 67,92 Z M72,92 A2,2 0 1,0 72,88 A2,2 0 1,0 72,92 Z M77,92 A2,2 0 1,0 77,88 A2,2 0 1,0 77,92 Z" />
+
+    <!-- Elephant Head -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M32,46 C32,30 46,24 64,24 C72,24 76,28 76,36 C76,52 64,62 50,62 L38,62 C34,62 32,54 32,46 Z" />
+
+    <!-- Trunk (Curved and expressive) -->
+    <path
+        android:strokeColor="#78909C"
+        android:strokeWidth="12"
+        android:strokeLineCap="round"
+        android:pathData="M38,54 C30,56 18,62 16,76 C14,88 24,96 32,92" />
+    <!-- Trunk Wrinkles -->
+    <path
+        android:strokeColor="#546E7A"
+        android:strokeWidth="1.5"
+        android:pathData="M32,58 L36,61 M26,67 L30,69 M20,77 L24,78 M19,86 L23,86" />
+
+    <!-- African Ear Outer & Inner -->
+    <path
+        android:fillColor="#90A4AE"
+        android:strokeColor="#546E7A"
+        android:strokeWidth="1.5"
+        android:pathData="M62,32 C50,32 42,42 42,56 C42,70 54,78 64,74 C72,70 70,36 62,32 Z" />
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M60,38 C52,38 48,46 48,56 C48,66 56,70 62,68 C66,64 66,42 60,38 Z" />
+
+    <!-- White Tusk -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#ECEFF1"
+        android:strokeWidth="1"
+        android:pathData="M34,64 C24,66 22,76 30,82 C30,76 34,70 38,66 Z" />
+
+    <!-- Eye with Highlight -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M40,42 A2.5,2.5 0 1,0 40,37 A2.5,2.5 0 1,0 40,42 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M39,39 A1,1 0 1,0 39,37 A1,1 0 1,0 39,39 Z" />
+</vector>

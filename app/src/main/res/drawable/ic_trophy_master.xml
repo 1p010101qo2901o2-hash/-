@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Trophy Cup -->
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M24,20 L72,20 L66,54 C62,68 54,72 48,72 C42,72 34,68 30,54 Z" />
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M48,20 L72,20 L66,54 C62,68 54,72 48,72 Z" />
+    <!-- Handles -->
+    <path
+        android:strokeColor="#FFB800"
+        android:strokeWidth="5"
+        android:pathData="M26,26 C12,26 12,50 28,52 M70,26 C84,26 84,50 68,52" />
+    <!-- Stem and Base -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M44,72 L52,72 L54,82 L42,82 Z" />
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M30,82 L66,82 L68,90 L28,90 Z" />
+    <!-- Star on Cup -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,30 L51,38 L59,38 L53,43 L55,51 L48,46 L41,51 L43,43 L37,38 L45,38 Z" />
+</vector>

@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Spiral Arm 1 -->
+    <path
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M48,48 C48,24 68,16 80,24 C90,32 86,56 70,68 C54,80 26,82 14,64 C2,44 14,16 40,8 C68,0 92,20 94,48" />
+    <!-- Spiral Arm 2 -->
+    <path
+        android:strokeColor="#A855F7"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M48,48 C48,72 28,80 16,72 C6,64 10,40 26,28 C42,16 70,14 82,32 C94,52 82,80 56,88" />
+    <!-- Center singularity -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M48,44 A4,4 0 1,0 48,52 A4,4 0 1,0 48,44 Z" />
+</vector>
