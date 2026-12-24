@@ -98,14 +98,11 @@ class PhonePlusViewModel(application: Application) : AndroidViewModel(applicatio
     private val _cleanerProgress = MutableStateFlow(0f)
     val cleanerProgress: StateFlow<Float> = _cleanerProgress.asStateFlow()
 
-    // Ultrasonic & Ambient Audio states
+    // Ultrasonic state
     private val _isUltrasonicPlaying = MutableStateFlow(false)
     val isUltrasonicPlaying: StateFlow<Boolean> = _isUltrasonicPlaying.asStateFlow()
     private val _ultrasonicFreq = MutableStateFlow(18500f)
     val ultrasonicFreq: StateFlow<Float> = _ultrasonicFreq.asStateFlow()
-
-    private val _activeAmbientMode = MutableStateFlow<String?>(null)
-    val activeAmbientMode: StateFlow<String?> = _activeAmbientMode.asStateFlow()
 
     // Live Ear Spy
     private val _isEarSpyActive = MutableStateFlow(false)
@@ -389,7 +386,6 @@ class PhonePlusViewModel(application: Application) : AndroidViewModel(applicatio
     private fun stopTransientToolAudio() {
         stopSpeakerCleaner()
         stopUltrasonic()
-        stopAmbientSound()
         stopEarSpy()
         audioEngines.stopMicMonitor()
         audioEngines.stopVoiceRecord()
@@ -456,22 +452,6 @@ class PhonePlusViewModel(application: Application) : AndroidViewModel(applicatio
         _isUltrasonicPlaying.value = false
     }
 
-    // --- AMBIENT SLEEP SOUNDS ---
-    fun toggleAmbientMode(mode: String) {
-        if (_activeAmbientMode.value == mode) {
-            stopAmbientSound()
-        } else {
-            _activeAmbientMode.value = mode
-            audioEngines.startAmbientNoise(mode, volume = 0.65f)
-            hapticHelper.tick()
-        }
-    }
-
-    fun stopAmbientSound() {
-        audioEngines.stopAmbient()
-        _activeAmbientMode.value = null
-    }
-
     // --- MIC TOOLS (BLOW / CLAP / EAR SPY / VISUALIZER) ---
     fun startBlowToTorch() {
         _micTriggerFeedback.value = "آماده تشخیص فوت به میکروفون..."
@@ -516,18 +496,20 @@ class PhonePlusViewModel(application: Application) : AndroidViewModel(applicatio
 
     // --- EXTRA VOLUME BOOSTER (LoudnessEnhancer on global session 0) ---
     fun setVolumeBoost(percent: Float) {
-        val p = percent.coerceIn(100f, 160f)
+        val p = percent.coerceIn(100f, 200f)
         _volumeBoostPercent.value = p
+        if (p >= 145f) {
+            audioManager?.setMediaVolumePercent(100f)
+        }
         try {
             if (loudnessEnhancer == null) {
                 loudnessEnhancer = LoudnessEnhancer(0)
             }
-            val gainMb = ((p - 100f) * 20f).toInt() // up to +1200 mB (~+12 dB)
+            val gainMb = ((p - 100f) * 20f).toInt() // up to +2000 mB (~+20 dB)
             loudnessEnhancer?.setTargetGain(gainMb)
             loudnessEnhancer?.enabled = p > 100f
         } catch (_: Exception) {
-            // Some OEMs restrict session 0; still adjust real media volume up
-            if (p >= 120f) audioManager?.setMediaVolumePercent(100f)
+            if (p >= 115f) audioManager?.setMediaVolumePercent(100f)
         }
     }
 

@@ -150,7 +150,6 @@ class RealBatteryMonitor(private val context: Context) {
  * Real-time PCM audio engines:
  * - Speaker dust/water sweep (165..440 Hz)
  * - Ultrasonic anti-mosquito tone (14..22 kHz)
- * - Procedural ambient sleep noise (Rain / Ocean / Fireplace)
  * - Microphone level / Blow / Clap monitor
  * - Real voice recorder + pitch/robot FX playback
  * - Live Ear-Spy pass-through amplifier
@@ -158,7 +157,6 @@ class RealBatteryMonitor(private val context: Context) {
 class RealAudioEngines(private val scope: CoroutineScope) {
 
     private var toneJob: Job? = null
-    private var ambientJob: Job? = null
     private var micJob: Job? = null
     private var earSpyJob: Job? = null
     private var voiceJob: Job? = null
@@ -268,56 +266,6 @@ class RealAudioEngines(private val scope: CoroutineScope) {
     fun stopTone() {
         toneJob?.cancel()
         toneJob = null
-    }
-
-    /** mode: "RAIN", "OCEAN", "FIRE" */
-    fun startAmbientNoise(mode: String, volume: Float = 0.6f) {
-        stopAmbient()
-        ambientJob = scope.launch(Dispatchers.IO) {
-            val sr = 22050
-            val minBuf = AudioTrack.getMinBufferSize(sr, AudioFormat.CHANNEL_OUT_MONO, AudioFormat.ENCODING_PCM_16BIT)
-            val track = try {
-                createMonoOutputTrack(sr, maxOf(minBuf, 4096))
-            } catch (_: Exception) { return@launch }
-            val buffer = ShortArray(2048)
-            var last = 0.0
-            var sampleIdx = 0L
-            try {
-                track.play()
-                while (isActive) {
-                    val v = volume.coerceIn(0f, 1f)
-                    for (i in buffer.indices) {
-                        val white = Random.nextDouble(-1.0, 1.0)
-                        val shaped = when (mode) {
-                            "OCEAN" -> {
-                                last = (last + 0.03 * white) / 1.03
-                                val wave = 0.35 + 0.65 * (0.5 + 0.5 * sin(sampleIdx / (sr * 2.2)))
-                                last * 5.0 * wave
-                            }
-                            "FIRE" -> {
-                                last = (last + 0.08 * white) / 1.08
-                                val crackle = if (Random.nextInt(1400) == 0) Random.nextDouble(-0.9, 0.9) else 0.0
-                                last * 3.0 + crackle * 0.65
-                            }
-                            else -> { // RAIN
-                                last = (last + 0.16 * white) / 1.16
-                                (last * 2.2 + white * 0.22)
-                            }
-                        }
-                        sampleIdx++
-                        buffer[i] = (shaped.coerceIn(-1.0, 1.0) * Short.MAX_VALUE * v).toInt().toShort()
-                    }
-                    track.write(buffer, 0, buffer.size)
-                }
-            } finally {
-                runCatching { track.stop(); track.release() }
-            }
-        }
-    }
-
-    fun stopAmbient() {
-        ambientJob?.cancel()
-        ambientJob = null
     }
 
     @SuppressLint("MissingPermission")
@@ -536,7 +484,6 @@ class RealAudioEngines(private val scope: CoroutineScope) {
 
     fun stopAll() {
         stopTone()
-        stopAmbient()
         stopMicMonitor()
         stopEarSpy()
         stopVoiceRecord()

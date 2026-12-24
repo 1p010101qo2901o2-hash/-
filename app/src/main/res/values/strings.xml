@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">گوشی+</string>
+    <string name="tile_torch">چراغ‌قوه گوشی+</string>
+    <string name="tile_camera">دوربین هوشمند</string>
+    <string name="tile_guardian">نگهبان حرکتی</string>
+    <string name="tile_speaker">پاک‌سازی اسپیکر</string>
+    <string name="widget_desc">نمایش زنده باتری، دما، چراغ‌قوه سریع و دوربین هوشمند گوشی+</string>
+    <string name="fgs_special_use_subtype">User-enabled sensor guardian (shake flashlight, flip to mute, unplug alarm, and battery level alert) that runs outside the app with a persistent notification.</string>
 </resources>
